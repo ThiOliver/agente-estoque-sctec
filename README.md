@@ -5,7 +5,7 @@ Projeto avaliativo de agentes de IA: Python, LLM, LangGraph, API de estoque do p
 ## Entrega
 
 - Repositório: https://github.com/ThiOliver/agente-estoque-sctec
-- Vídeo demonstrativo: **gravado pelo aluno; link pendente de inclusão**.
+- Vídeo demonstrativo: [abrir a pasta com o vídeo no Google Drive](https://drive.google.com/drive/folders/179r2X-MKKj8CrGSif6Z6krudbcaW7MJw?usp=drive_link).
 - Modalidade: **projeto individual**.
 - Aluno: **Thiago Oliveira**.
 - Prazo do documento: **30/11/2026 às 22h**, horário de São Paulo, no AVA.
@@ -137,9 +137,9 @@ Repositório do professor: https://github.com/wangsouza/api-estoque
 
 O código do agente está neste repositório. A API do professor é um componente separado.
 
-## Entregáveis pendentes
+## Submissão no AVA
 
-- Incluir o link do vídeo já gravado e conferir o acesso sem login.
+- Abrir o link do vídeo em janela anônima e conferir o acesso sem login.
 - Conferir duração máxima de cinco minutos e os itens demonstrados antes de submeter.
 - Submeter os links de GitHub e vídeo no AVA.
 
@@ -182,7 +182,7 @@ As quantidades são comparadas por Python: zero significa esgotado; acima de zer
 
 Somente consultas por um código de produto por vez; não cadastra nem altera dados. Por isso, não há ação sensível que exija aprovação humana. Perguntas conceituais dependem da resposta do modelo e podem conter imprecisões. Instruções do LLM não garantem proteção absoluta contra entradas maliciosas: a ferramenta é restrita a leitura, e o código escolhido deve estar presente na pergunta. Indisponibilidade do modelo ou da API produz uma mensagem controlada.
 
-O workflow está integrado e exportado. O vídeo foi gravado pelo aluno; falta incluir seu link e conferir a duração máxima de cinco minutos.
+O workflow está integrado e exportado. O vídeo foi gravado pelo aluno e sua pasta no Drive está indicada na seção Entrega. Antes de submeter, conferir o acesso ao arquivo e a duração máxima de cinco minutos.
 
 ## Ordem de leitura para quem está começando
 
@@ -244,8 +244,8 @@ Se o servidor indicar `address already in use`, verifique `/health` antes de ini
 | Segurança e limites | `.gitignore`, validações e ferramenta somente de leitura | Sem ações que alterem produtos |
 | Três cenários obrigatórios | `evidencias/cenarios_agente.json` | Três cenários reais aprovados |
 | Testes adicionais (opcionais) | `tests/` e `evidencias/testes_unitarios.json` | Sete testes locais aprovados |
-| README e reprodução | Este arquivo e comandos abaixo | Documentado; link do vídeo pendente |
-| Vídeo até cinco minutos | Link na seção Entrega | Gravação informada pelo aluno; link pendente |
+| README e reprodução | Este arquivo e comandos abaixo | Documentado; link na seção Entrega |
+| Vídeo até cinco minutos | Link na seção Entrega | Pasta do vídeo indicada; conferir acesso e duração antes do envio |
 
 ### Entradas e resultados dos três cenários
 
