@@ -5,7 +5,7 @@ Projeto avaliativo de agentes de IA: Python, LLM, LangGraph, API de estoque do p
 ## Entrega
 
 - Repositório: https://github.com/ThiOliver/agente-estoque-sctec
-- Vídeo demonstrativo: **pendente de gravação e inclusão do link**.
+- Vídeo demonstrativo: **gravado pelo aluno; link pendente de inclusão**.
 - Modalidade: **projeto individual**.
 - Aluno: **Thiago Oliveira**.
 - Prazo do documento: **30/11/2026 às 22h**, horário de São Paulo, no AVA.
@@ -27,10 +27,10 @@ Para baixar este projeto em outro computador:
 ```bash
 git clone https://github.com/ThiOliver/agente-estoque-sctec.git
 cd agente-estoque-sctec
-git switch develop
+git switch main
 ```
 
-Durante a preparação da entrega, a versão integrada está em `develop`; a versão final será promovida para `main`. Os caminhos de execução abaixo são relativos à pasta do projeto, independentemente do nome escolhido para ela.
+A versão revisada do projeto está em `main`; as etapas de desenvolvimento permanecem no histórico das branches. Os caminhos de execução abaixo são relativos à pasta do projeto, independentemente do nome escolhido para ela.
 
 ## Executar a API de apoio
 
@@ -135,12 +135,12 @@ Referências: https://docs.docker.com/engine/network/drivers/host/ e https://doc
 
 Repositório do professor: https://github.com/wangsouza/api-estoque
 
-O código do agente será desenvolvido neste repositório. A API do professor é um componente separado.
+O código do agente está neste repositório. A API do professor é um componente separado.
 
 ## Entregáveis pendentes
 
-- Disponibilizar o vídeo demonstrativo de até cinco minutos e incluir seu link.
-- Incluir o link do vídeo, promover a entrega revisada para `main` e conferir os links sem login.
+- Incluir o link do vídeo já gravado e conferir o acesso sem login.
+- Conferir duração máxima de cinco minutos e os itens demonstrados antes de submeter.
 - Submeter os links de GitHub e vídeo no AVA.
 
 Credenciais devem permanecer em `.env`, fora do Git. O projeto utiliza dados fictícios.
@@ -182,7 +182,7 @@ As quantidades são comparadas por Python: zero significa esgotado; acima de zer
 
 Somente consultas por um código de produto por vez; não cadastra nem altera dados. Por isso, não há ação sensível que exija aprovação humana. Perguntas conceituais dependem da resposta do modelo e podem conter imprecisões. Instruções do LLM não garantem proteção absoluta contra entradas maliciosas: a ferramenta é restrita a leitura, e o código escolhido deve estar presente na pergunta. Indisponibilidade do modelo ou da API produz uma mensagem controlada.
 
-O workflow está integrado e exportado. Ainda falta preparar e incluir o vídeo de até cinco minutos.
+O workflow está integrado e exportado. O vídeo foi gravado pelo aluno; falta incluir seu link e conferir a duração máxima de cinco minutos.
 
 ## Ordem de leitura para quem está começando
 
@@ -244,8 +244,8 @@ Se o servidor indicar `address already in use`, verifique `/health` antes de ini
 | Segurança e limites | `.gitignore`, validações e ferramenta somente de leitura | Sem ações que alterem produtos |
 | Três cenários obrigatórios | `evidencias/cenarios_agente.json` | Três cenários reais aprovados |
 | Testes adicionais (opcionais) | `tests/` e `evidencias/testes_unitarios.json` | Sete testes locais aprovados |
-| README e reprodução | Este arquivo e comandos abaixo | Documentado; vídeo pendente |
-| Vídeo até cinco minutos | Link na seção Entrega | Vídeo e link pendentes |
+| README e reprodução | Este arquivo e comandos abaixo | Documentado; link do vídeo pendente |
+| Vídeo até cinco minutos | Link na seção Entrega | Gravação informada pelo aluno; link pendente |
 
 ### Entradas e resultados dos três cenários
 
