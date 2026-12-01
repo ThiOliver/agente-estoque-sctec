@@ -5,7 +5,7 @@ Projeto avaliativo de agentes de IA: Python, LLM, LangGraph, API de estoque do p
 ## Entrega
 
 - Repositório: https://github.com/ThiOliver/agente-estoque-sctec
-- Vídeo demonstrativo: [abrir a pasta com o vídeo no Google Drive](https://drive.google.com/drive/folders/179r2X-MKKj8CrGSif6Z6krudbcaW7MJw?usp=drive_link).
+- Vídeo demonstrativo: [abrir a pasta com o vídeo no Google Drive](https://drive.google.com/drive/folders/179r2X-MKKj8CrGSif6Z6krudbcaW7MJw).
 - Modalidade: **projeto individual**.
 - Aluno: **Thiago Oliveira**.
 - Prazo do documento: **30/11/2026 às 22h**, horário de São Paulo, no AVA.
